@@ -2,5 +2,7 @@ loguru
 polars
 streamlit
 plotly
+statsmodels
+matplotlib
 
 
