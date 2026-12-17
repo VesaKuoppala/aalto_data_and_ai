@@ -1,0 +1,6 @@
+loguru
+polars
+streamlit
+plotly
+
+
